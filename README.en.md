@@ -107,7 +107,7 @@ sharedControl:
 
 ```sh
 npm pack                                     # or: pnpm pack
-dsh plugin --profile <profile> add file:/abs/path/dsh-whale-tts-0.6.1.tgz
+dsh plugin --profile <profile> add file:/abs/path/dsh-whale-tts-0.6.2.tgz
 dsh --profile <profile> --dump-config | grep dsh-whale-tts   # layer must appear
 ```
 
@@ -117,7 +117,7 @@ dsh --profile <profile> --dump-config | grep dsh-whale-tts   # layer must appear
 
 ### From npm
 
-Published on npm (current `latest` is `0.6.1`):
+Published on npm (current `latest` is `0.6.2`):
 
 ```sh
 dsh plugin --profile <profile> add dsh-whale-tts

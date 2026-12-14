@@ -92,7 +92,7 @@ sharedControl:
 
 ```sh
 npm pack
-dsh plugin --profile <profile> add file:/绝对路径/dsh-whale-tts-0.6.1.tgz
+dsh plugin --profile <profile> add file:/绝对路径/dsh-whale-tts-0.6.2.tgz
 dsh --profile <profile> --dump-config | grep dsh-whale-tts   # 应出现本包层
 ```
 
@@ -101,7 +101,7 @@ dsh --profile <profile> --dump-config | grep dsh-whale-tts   # 应出现本包�
 
 ### npm
 
-已发布到 npm（当前 latest 为 `0.6.1`）：
+已发布到 npm（当前 latest 为 `0.6.2`）：
 
 ```sh
 dsh plugin --profile <profile> add dsh-whale-tts
