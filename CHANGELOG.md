@@ -4,6 +4,15 @@ All notable changes to `dsh-whale-tts` are documented in this file. The format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.2] - 2026-12-14
+
+### 兼容性
+
+- 支持 DSH 0.3.0-rc.2：`engines.dsh` 改为 `>=0.2.1-rc.4 <0.4.0-0`，并在 0.3.0-rc.2 上验证 Host 工具、设置 RPC 和 Client 设置卡。
+- Client 类型依赖升级到 React 19.3（DSH 0.3 的 Web/Desktop 模块表为 React 19.3）；构建仍从宿主 module table 取 React，不自带副本。
+- 修正 schemastery 3.20 下的声明生成，避免 `Config` 推断类型引用 cosmokit 内部路径。
+- 固定 rollup 4.67.2，避免新版 Windows 原生包在部分 Node 24.22 运行时下加载失败。
+
 ## [0.6.1] - 2026-11-16
 
 ### Added

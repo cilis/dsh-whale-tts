@@ -306,7 +306,8 @@ export interface Config {
 }
 
 /** Plugin configuration schema. */
-export const Config = z.object({
+// The explicit annotation keeps declaration emit independent of schemastery/cosmokit internals.
+export const Config: any = z.object({
   provider: volatileSchema(z.string().default('mimo')),
   fallback: volatileSchema(z.array(z.string()).default(['sapi'])),
   providers: z.dict(ProviderSchema).default(DEFAULT_PROVIDERS),

@@ -92,7 +92,7 @@ sharedControl:
 
 | Requirement | Notes |
 |---|---|
-| DeepSeek Harness `>= 0.2.1-rc.4 < 0.3.0-0` | `engines.dsh` is enforced at install time |
+| DeepSeek Harness `>= 0.2.1-rc.4 < 0.4.0-0` | `engines.dsh` is enforced at install time; verified on 0.3.0-rc.2 |
 | Node.js `>= 24.9` | DSH runtime requirement |
 | A profile that mounts `@deepseek-ai/dsh-base` | provides `ctx.tools`; all bundled profiles include it |
 | A Web profile for the settings card | the host half works headless without it |
