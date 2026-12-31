@@ -4,6 +4,13 @@ All notable changes to `dsh-whale-tts` are documented in this file. The format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.3] - 2026-12-31
+
+### 兼容性
+
+- 支持 DSH 0.4.0-rc.2：`engines.dsh` 放宽为 `>=0.2.1-rc.4 <0.5.0-0`，并在 0.4.0-rc.2 上验证 Host 工具与设置 RPC，Client 构建与 slot 契约通过。
+- 开发依赖 `@deepseek-ai/cordis` 对齐到 4.3；运行时的 Cordis 仍由 DSH 宿主提供。
+
 ## [0.6.2] - 2026-12-14
 
 ### 兼容性
